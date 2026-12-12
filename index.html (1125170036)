@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>PaaS Deployment - Cloud Computing</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #eef2f5;
+      text-align: center;
+      padding-top: 60px;
+    }
+    .container {
+      background: white;
+      max-width: 600px;
+      margin: auto;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #0070f3;
+    }
+    .badge {
+      background-color: #0070f3;
+      color: white;
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-weight: bold;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">PaaS Automated Deployment</span>
+    <h1>Aplikasi Web Berhasil Berjalan!</h1>
+    <p>Deployed via Platform as a Service (PaaS) without server configuration.</p>
+    <hr>
+    <p><strong>Nama Mahasiswa:</strong> [ISI NAMA LENGKAP ANDA]</p>
+    <p><strong>NIM:</strong> 1125170036</p>
+    <p><strong>Dosen Pengampu:</strong> Ridwan, S.Kom., M.M.</p>
+  </div>
+</body>
+</html>
